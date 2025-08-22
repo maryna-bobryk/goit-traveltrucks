@@ -1,0 +1,13 @@
+.wrapper {
+  padding: 48px 64px 52px 64px;
+}
+
+.compersPage {
+  display: flex;
+  gap: 64px;
+  margin-bottom: 40px;
+}
+.loadMore {
+  display: flex;
+  justify-content: flex-end;
+}
